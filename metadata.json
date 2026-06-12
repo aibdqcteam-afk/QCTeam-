@@ -1,0 +1,6 @@
+{
+  "name": "LifeDrop",
+  "description": "Modern Red and White themed Blood Donation app with search, emergency requests, profile management, and chat support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
